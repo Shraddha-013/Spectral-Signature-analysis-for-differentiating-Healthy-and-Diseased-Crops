@@ -1,0 +1,884 @@
+{
+  "apple__black_rot": {
+    "disease_name": "Black Rot",
+    "crop": "Apple",
+    "severity": "High",
+    "symptoms": [
+      "Dark brown to black lesions with concentric rings",
+      "Sunken appearance on fruit",
+      "Cankers on twigs and branches"
+    ],
+    "causes": "Fungal infection caused by Botryosphaeria obtusa",
+    "optimal_conditions": "Warm, humid conditions (68-77°F)",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply copper-based fungicides (Bordeaux mixture)",
+          "Use thiophanate-methyl fungicide",
+          "Apply benomyl fungicide at 14-day intervals",
+          "Spray during dormant season for excellent coverage"
+        ]
+      },
+      {
+        "type": "Organic",
+        "methods": [
+          "Remove and destroy infected fruit and branches",
+          "Apply neem oil spray",
+          "Use sulphur-based fungicides",
+          "Maintain proper tree pruning for air circulation"
+        ]
+      }
+    ],
+    "prevention": [
+      "Remove dead or diseased branches",
+      "Improve air circulation through pruning",
+      "Avoid wounding trees",
+      "Keep orchard clean of debris",
+      "Apply preventive fungicides before bloom"
+    ],
+    "frequency": "Spray every 14-21 days during growing season",
+    "yield_impact": "30-50% crop loss if untreated"
+  },
+  "apple__healthy": {
+    "disease_name": "Healthy",
+    "crop": "Apple",
+    "severity": "None",
+    "symptoms": [],
+    "causes": "No disease detected",
+    "treatment": [
+      {
+        "type": "Maintenance",
+        "methods": [
+          "Continue regular watering schedule (1-2 inches per week)",
+          "Apply balanced fertilizer (NPK 10:10:10)",
+          "Monitor for early disease signs",
+          "Maintain proper pruning for canopy management"
+        ]
+      }
+    ],
+    "prevention": [
+      "Maintain optimal irrigation",
+      "Regular monitoring and scouting",
+      "Proper pruning and canopy ventilation",
+      "Timely removal of dead wood"
+    ]
+  },
+  "apple__rotten": {
+    "disease_name": "Fruit Rot",
+    "crop": "Apple",
+    "severity": "High",
+    "symptoms": [
+      "Soft, brown decay on fruit skin",
+      "Rapid spreading of decay",
+      "Wrinkled appearance"
+    ],
+    "causes": "Post-harvest storage disease caused by Glomerella cingulata",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Pre-storage treatment with 2-4°C cold water",
+          "Apply diphenylamine (DPA) preservative before storage",
+          "Use fungicidal dips (Thiabendazole-based)",
+          "Maintain proper cold storage at 0-2°C"
+        ]
+      },
+      {
+        "type": "Physical",
+        "methods": [
+          "Proper ventilation in storage",
+          "Maintain 85-90% relative humidity",
+          "Remove diseased fruits immediately",
+          "Use paddy husk or straw for insulation"
+        ]
+      }
+    ],
+    "prevention": [
+      "Harvest at optimal ripeness",
+      "Handle carefully to avoid bruising",
+      "Use proper storage containers",
+      "Maintain cold chain integrity"
+    ]
+  },
+  "apple__rust": {
+    "disease_name": "Cedar Apple Rust",
+    "crop": "Apple",
+    "severity": "Medium",
+    "symptoms": [
+      "Yellow to orange spots on leaves",
+      "Rusty-colored tube-like structures on fruit",
+      "Premature leaf drop"
+    ],
+    "causes": "Fungal infection caused by Gymnosporangium juniperi-virginianae",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply mancozeb fungicide (2.5 g/L)",
+          "Use myclobutanil spray",
+          "Apply triadimefon (Bayleton) fungicide",
+          "Spray from leaf emergence to petal fall"
+        ]
+      },
+      {
+        "type": "Cultural",
+        "methods": [
+          "Remove nearby juniper and cedar trees (200+ ft)",
+          "Prune infected branches",
+          "Thin flowers for air circulation",
+          "Remove fallen leaves and debris"
+        ]
+      }
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Use preventive fungicide spray",
+      "Maintain distance from alternate hosts",
+      "Remove gall-infected juniper foliage"
+    ]
+  },
+  "apple__scab": {
+    "disease_name": "Apple Scab",
+    "crop": "Apple",
+    "severity": "High",
+    "symptoms": [
+      "Olive-brown circular lesions on leaves",
+      "Cracked, scabby appearance on fruit",
+      "Premature leaf drop",
+      "Reduced fruit quality"
+    ],
+    "causes": "Fungal infection caused by Venturia inaequalis",
+    "optimal_conditions": "Cool, wet spring conditions (12-21°C)",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply captan fungicide (2.5 g/L)",
+          "Use sulfur dust (90% min)",
+          "Apply phthaltan fungicide",
+          "Use dodine fungicide",
+          "Spray at 10-14 day intervals"
+        ]
+      },
+      {
+        "type": "Organic",
+        "methods": [
+          "Apply sulphur powder",
+          "Use lime-sulfur spray",
+          "Neem oil applications",
+          "Copper-based fungicides"
+        ]
+      }
+    ],
+    "prevention": [
+      "Prune to improve air circulation",
+      "Remove infected leaves and twigs",
+      "Rake and remove fallen leaves (harbor fungal spores)",
+      "Use resistant cultivars like Liberty, Priscilla",
+      "Apply preventive sprays in spring"
+    ],
+    "frequency": "Weekly sprays from bud break to petal fall"
+  },
+  "cassava__bacterial_blight": {
+    "disease_name": "Bacterial Blight",
+    "crop": "Cassava",
+    "severity": "High",
+    "symptoms": [
+      "Water-soaked lesions on leaves and stems",
+      "Yellow halo around lesions",
+      "Leaf drop and stem cankers",
+      "Plant wilting"
+    ],
+    "causes": "Bacterial infection caused by Xanthomonas axonopodis pv. manihotis",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply copper oxychloride (1%) spray",
+          "Use Bordeaux mixture (1%)",
+          "Apply copper sulfate (0.5%)",
+          "Spray every 10-15 days"
+        ]
+      },
+      {
+        "type": "Cultural",
+        "methods": [
+          "Remove infected plants completely",
+          "Disinfect tools with 10% bleach solution",
+          "Improve drainage to reduce humidity",
+          "Use healthy cuttings for propagation"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use disease-free cuttings",
+      "Plant resistant varieties",
+      "Avoid overhead irrigation",
+      "Maintain field sanitation",
+      "Proper spacing for air flow"
+    ]
+  },
+  "cassava__brown_streak_disease": {
+    "disease_name": "Brown Streak Virus",
+    "crop": "Cassava",
+    "severity": "Very High",
+    "symptoms": [
+      "Brown streaks on stems and petioles",
+      "Necrosis of root tissue",
+      "Reduced root yield",
+      "Leaf mottling and distortion"
+    ],
+    "causes": "Viral infection - no chemical cure available",
+    "treatment": [
+      {
+        "type": "Cultural",
+        "methods": [
+          "Remove and destroy infected plants entirely",
+          "Quarantine affected plots (minimum 50m)",
+          "Use virus-free cuttings only",
+          "Control insect vectors (whiteflies, mealybugs)"
+        ]
+      },
+      {
+        "type": "Biological",
+        "methods": [
+          "Install yellow sticky traps for vectors",
+          "Plant barrier crops (maize, sorghum)",
+          "Encourage natural predators"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free planting material",
+      "Plant resistant varieties (NASE 14, NASE 15)",
+      "Immediate removal of symptomatic plants",
+      "Vector management is critical"
+    ]
+  },
+  "cassava__green_mottle": {
+    "disease_name": "Green Mottle Virus",
+    "crop": "Cassava",
+    "severity": "Medium",
+    "symptoms": [
+      "Light and dark green mottling on leaves",
+      "Slight leaf distortion",
+      "Generally asymptomatic in roots"
+    ],
+    "causes": "Viral infection (Cassava Green Mottle Virus)",
+    "treatment": [
+      {
+        "type": "Management",
+        "methods": [
+          "Monitor and remove severely symptomatic plants",
+          "Use healthy planting material",
+          "Control vector population (whiteflies)"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use certified virus-free cuttings",
+      "Maintain strict field sanitation",
+      "Vector control programs"
+    ]
+  },
+  "cassava__healthy": {
+    "disease_name": "Healthy",
+    "crop": "Cassava",
+    "severity": "None",
+    "symptoms": [],
+    "causes": "No disease detected",
+    "treatment": [
+      {
+        "type": "Maintenance",
+        "methods": [
+          "Maintain NPK (10:10:10) fertility 12 months after planting",
+          "Water management: 500-1000mm/year rainfall optimal",
+          "Weed control up to 3-4 months after planting",
+          "Regular monitoring for pests and diseases"
+        ]
+      }
+    ],
+    "prevention": [
+      "Continue crop rotation",
+      "Monitor weather patterns",
+      "Scout regularly for early disease signs"
+    ]
+  },
+  "cassava__mosaic_disease": {
+    "disease_name": "Cassava Mosaic Disease",
+    "crop": "Cassava",
+    "severity": "Very High",
+    "symptoms": [
+      "Severe leaf mosaic and mottling",
+      "Leaf distortion and curling",
+      "Stunted plant growth",
+      "Significant yield reduction (60-90%)"
+    ],
+    "causes": "Begomoviruses transmitted by whiteflies",
+    "treatment": [
+      {
+        "type": "Exclusion",
+        "methods": [
+          "Remove ALL infected plants immediately",
+          "Establish disease-free plots",
+          "Use only certified planting material",
+          "Implement vector control measures"
+        ]
+      },
+      {
+        "type": "Vector Control",
+        "methods": [
+          "Use yellow sticky traps (10 per 100m2)",
+          "Apply insecticidal soap spray",
+          "Use neem-based insecticides",
+          "Release beneficial insects (ladybugs, parasitic wasps)"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use resistant/tolerant varieties",
+      "Use disease-free planting material",
+      "Plant barrier crops (200m isolation)",
+      "Aggressive whitefly management"
+    ]
+  },
+  "chilli__healthy": {
+    "disease_name": "Healthy",
+    "crop": "Chilli",
+    "severity": "None",
+    "symptoms": [],
+    "causes": "No disease detected",
+    "treatment": [
+      {
+        "type": "Maintenance",
+        "methods": [
+          "Regular irrigation: 25-40mm/week during fruiting",
+          "Fertilizer: NPK (19:19:19) every 4-6 weeks",
+          "Mulching to retain soil moisture",
+          "Regular pruning for better yield"
+        ]
+      }
+    ],
+    "prevention": [
+      "Continue integrated pest management",
+      "Scout for early pest signs",
+      "Maintain proper plant spacing"
+    ]
+  },
+  "chilli__leaf_curl": {
+    "disease_name": "Chilli Leaf Curl",
+    "crop": "Chilli",
+    "severity": "High",
+    "symptoms": [
+      "Leaf rolling and curling",
+      "Yellowing of leaves",
+      "Stunted plant growth",
+      "Reduced fruit set"
+    ],
+    "causes": "Whitefly-transmitted viral complex",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply imidacloprid (0.005%) spray",
+          "Use thiamethoxam (0.01%) insecticide",
+          "Apply spinosad (0.01%) for organic control",
+          "Spray every 7-10 days"
+        ]
+      },
+      {
+        "type": "Cultural",
+        "methods": [
+          "Remove infected plants",
+          "Install yellow sticky traps",
+          "Remove alternate hosts (weeds)",
+          "Use reflective mulch (silver plastic)"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Plant neem trees as windbreaks",
+      "Early removal of symptomatic plants",
+      "Restrict plant movements"
+    ]
+  },
+  "chilli__leaf_spot": {
+    "disease_name": "Leaf Spot",
+    "crop": "Chilli",
+    "severity": "Medium",
+    "symptoms": [
+      "Small brown spots with concentric rings on leaves",
+      "Spots may coalesce",
+      "Premature leaf drop",
+      "Reduced photosynthesis"
+    ],
+    "causes": "Fungal infection (Colletotrichum, Alternia, Fusarium species)",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply mancozeb (2.5 g/L) spray",
+          "Use carbendazim (0.1%) fungicide",
+          "Apply copper oxychloride (1%)",
+          "Spray at 10-14 day intervals"
+        ]
+      },
+      {
+        "type": "Organic",
+        "methods": [
+          "Apply Bordeaux mixture (1%)",
+          "Use sulfur dust (90% purity)",
+          "Neem oil sprays",
+          "Remove leaf litter and debris"
+        ]
+      }
+    ],
+    "prevention": [
+      "Improve air circulation",
+      "Avoid overhead irrigation",
+      "Remove diseased leaves promptly",
+      "Maintain field sanitation"
+    ]
+  },
+  "chilli__whitefly": {
+    "disease_name": "Whitefly Infestation",
+    "crop": "Chilli",
+    "severity": "High",
+    "symptoms": [
+      "Yellowing and wilting of leaves",
+      "Leaf curling and premature drop",
+      "Sticky honeydew on leaves",
+      "Sooty mold development"
+    ],
+    "causes": "Whitefly pest (Bemisia tabaci) feeding and virus transmission",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply neem oil (3%) spray",
+          "Use insecticidal soap",
+          "Apply imidacloprid (0.005%)",
+          "Spray every 5-7 days as needed"
+        ]
+      },
+      {
+        "type": "Physical",
+        "methods": [
+          "Use yellow sticky traps (10 per 100m2)",
+          "Strong water spray to dislodge insects",
+          "Remove heavily infested leaves",
+          "Mulch with aluminum or reflective material"
+        ]
+      }
+    ],
+    "prevention": [
+      "Plant barrier/trap crops",
+      "Maintain good field sanitation",
+      "Scout regularly for early detection",
+      "Use resistant varieties"
+    ]
+  },
+  "chilli__yellowish": {
+    "disease_name": "Yellowing/Nutritional Deficiency",
+    "crop": "Chilli",
+    "severity": "Medium",
+    "symptoms": [
+      "Overall yellowing of leaves",
+      "Interveinal chlorosis (yellowing between veins)",
+      "Reduced plant vigor",
+      "Lower fruit quality"
+    ],
+    "causes": "Possible iron deficiency, magnesium deficiency, or overwatering",
+    "treatment": [
+      {
+        "type": "Nutritional",
+        "methods": [
+          "Apply iron chelate (0.5%) foliar spray",
+          "Use Epsom salt (magnesium sulfate) at 2g/L",
+          "Soil pH adjustment if needed (optimal: 6-7)",
+          "Apply balanced NPK fertilizer"
+        ]
+      },
+      {
+        "type": "Cultural",
+        "methods": [
+          "Improve soil drainage",
+          "Reduce irrigation frequency",
+          "Add organic matter to soil",
+          "Mulch to improve soil moisture retention"
+        ]
+      }
+    ],
+    "prevention": [
+      "Maintain proper soil pH",
+      "Regular soil testing",
+      "Balanced fertilizer application",
+      "Proper irrigation management"
+    ]
+  },
+  "corn__common_rust": {
+    "disease_name": "Common Rust",
+    "crop": "Corn",
+    "severity": "High",
+    "symptoms": [
+      "Small red-brown pustules on leaves",
+      "Oval or elongated lesions",
+      "Affected leaves appear rusty",
+      "Severe leaf damage and necrosis"
+    ],
+    "causes": "Fungal infection caused by Puccinia sorghi",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply propiconazole (0.1%) fungicide",
+          "Use triticale (0.1%) spray",
+          "Apply azoxystrobin fungicide",
+          "Spray when pustules appear or weekly during infection period"
+        ]
+      }
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Destroy alternate host plants (Oxalis)",
+      "Proper field sanitation",
+      "Avoid overhead irrigation",
+      "Ensure proper plant spacing"
+    ]
+  },
+  "corn__gray_leaf_spot": {
+    "disease_name": "Gray Leaf Spot",
+    "crop": "Corn",
+    "severity": "High",
+    "symptoms": [
+      "Rectangular gray lesions with dark borders",
+      "Lesions appear between leaf veins",
+      "Premature leaf senescence",
+      "Significant defoliation"
+    ],
+    "causes": "Fungal infection caused by Cercospora zeae-maydis",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply pyraclostrobin/fluxapyroxad fungicide",
+          "Use mancozeb (2.5 g/L)",
+          "Apply chlorothalonil fungicide",
+          "Spray at R3-R4 growth stage"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use resistant seed varieties",
+      "Crop rotation (avoid corn 2+ years)",
+      "Remove crop residue",
+      "Proper field sanitation",
+      "Avoid susceptible soil-borne fungi"
+    ]
+  },
+  "corn__healthy": {
+    "disease_name": "Healthy",
+    "crop": "Corn",
+    "severity": "None",
+    "symptoms": [],
+    "causes": "No disease detected",
+    "treatment": [
+      {
+        "type": "Maintenance",
+        "methods": [
+          "Irrigation: 25-40mm/week during critical periods",
+          "Fertilizer: 150-200 kg N/hectare split application",
+          "Weed management through V4 stage",
+          "Pest monitoring for corn borers and armyworms"
+        ]
+      }
+    ],
+    "prevention": [
+      "Maintain integrated pest management",
+      "Continue regular scouting",
+      "Maintain field cleanliness",
+      "Proper water management"
+    ]
+  },
+  "corn__northern_leaf_blight": {
+    "disease_name": "Northern Leaf Blight",
+    "crop": "Corn",
+    "severity": "Very High",
+    "symptoms": [
+      "Long, narrow, elliptical lesions on leaves",
+      "Gray-tan colored lesions with darker borders",
+      "Lesions may merge and kill entire leaves",
+      "Rapid disease progression in cool, wet conditions"
+    ],
+    "causes": "Fungal infection caused by Exserohilum turcicum",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply triazole fungicides (propiconazole, tebuconazole)",
+          "Use strobilurin fungicides (azoxystrobin)",
+          "Apply combination fungicides for better control",
+          "Spray at V8-R2 growth stages"
+        ]
+      }
+    ],
+    "prevention": [
+      "Plant resistant hybrids (tropical, subtropical regions especially)",
+      "Practice crop rotation (2-3 years)",
+      "Remove infected crop residue",
+      "Plow under crop residue",
+      "Maintain good AIR circulation"
+    ]
+  },
+  "sugar_cane__bacterial_blight": {
+    "disease_name": "Bacterial Blight",
+    "crop": "Sugar Cane",
+    "severity": "High",
+    "symptoms": [
+      "Long, narrow red-brown streaks on leaves and stems",
+      "Yellow halo around lesions",
+      "Leaf wilt and premature senescence",
+      "Stem cankers and plant death"
+    ],
+    "causes": "Bacterial infection caused by Xanthomonas albilineans",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply copper oxychloride (1%) spray",
+          "Use Bordeaux mixture (1%)",
+          "Apply sulfur-copper combinations",
+          "Spray every 10-15 days"
+        ]
+      },
+      {
+        "type": "Cultural",
+        "methods": [
+          "Use disease-free seed cane",
+          "Remove infected stools completely",
+          "Disinfect tools with 10% bleach",
+          "Improve field drainage"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use healthy, certified seed cane",
+      "Plant resistant varieties",
+      "Avoid field entry during wet conditions",
+      "Proper field sanitation",
+      "Clean implements between fields"
+    ]
+  },
+  "sugar_cane__healthy": {
+    "disease_name": "Healthy",
+    "crop": "Sugar Cane",
+    "severity": "None",
+    "symptoms": [],
+    "causes": "No disease detected",
+    "treatment": [
+      {
+        "type": "Maintenance",
+        "methods": [
+          "Irrigation: 20-25mm/week or 100-125 mm/month",
+          "Fertilizer: 150 kg N + 60 kg K per hectare",
+          "Weed control up to 6 months after planting",
+          "Regular monitoring for pests (shoot borer, scale)"
+        ]
+      }
+    ],
+    "prevention": [
+      "Continue integrated crop management",
+      "Regular field scouting",
+      "Proper harvest timing (11-13 months)",
+      "Maintain soil health"
+    ]
+  },
+  "sugar_cane__red_rot": {
+    "disease_name": "Red Rot",
+    "crop": "Sugar Cane",
+    "severity": "Very High",
+    "symptoms": [
+      "Red discoloration inside culm (stem)",
+      "Dry rot and stalk deterioration",
+      "Leaf yellowing and wilting",
+      "Significant yield and quality loss"
+    ],
+    "causes": "Fungal infection caused by Glomerella tucumanensis (Colletotrichum falcatum)",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Sett treatment: Carbendazim (2.5 g/L) or Copper sulfate (0.5%)",
+          "Dip seed cane in fungicide solution for 15-20 minutes",
+          "Foliar spray: Bordeaux mixture (1%)",
+          "Apply every 15-20 days during monsoon"
+        ]
+      },
+      {
+        "type": "Cultural",
+        "methods": [
+          "Use disease-free seed material only",
+          "Practice crop rotation (minimum 3 years off sugarcane)",
+          "Remove and destroy infected stools",
+          "Hot water treatment (50°C for 30 min) optional"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free seed cane",
+      "Plant resistance varieties (CoC671, CoC0118, etc.)",
+      "Proper sett treatment before planting",
+      "Immediate removal of infected plants",
+      "Field sanitation"
+    ]
+  },
+  "sugar_cane__rust": {
+    "disease_name": "Rust",
+    "crop": "Sugar Cane",
+    "severity": "Medium",
+    "symptoms": [
+      "Small reddish-brown pustules on leaves",
+      "Rust-colored powdery deposit on leaf surface",
+      "Leaf chlorosis and premature senescence",
+      "Usually appears late in growing season"
+    ],
+    "causes": "Fungal infection caused by Puccinia kuehnii",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply sulfur dust (90% purity)",
+          "Use mancozeb (2.5 g/L) spray",
+          "Apply propiconazole fungicide",
+          "Spray every 14-21 days if needed"
+        ]
+      }
+    ],
+    "prevention": [
+      "Plant resistant varieties",
+      "Ensure adequate potassium nutrition",
+      "Proper plant spacing for air circulation",
+      "Avoid overhead irrigation",
+      "Remove crop residue"
+    ]
+  },
+  "wheat__brown_rust": {
+    "disease_name": "Brown Rust (Leaf Rust)",
+    "crop": "Wheat",
+    "severity": "High",
+    "symptoms": [
+      "Small, circular, reddish-brown pustules on leaves",
+      "Typically appears on upper leaf surface",
+      "Can affect stems and glumes",
+      "Significant yield reduction if severe"
+    ],
+    "causes": "Fungal infection caused by Puccinia triticina",
+    "optimal_conditions": "Moderate temperatures (15-20°C) and high humidity",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply propiconazole (0.1%) fungicide spray",
+          "Use tebuconazole (0.1%) spray",
+          "Apply azoxystrobin+propiconazole combination",
+          "Spray at flag leaf emergence or boot stage"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use resistant wheat varieties",
+      "Apply preventive fungicide at boot stage",
+      "Avoid planting susceptible varieties",
+      "Proper field sanitation",
+      "Remove volunteer wheat"
+    ]
+  },
+  "wheat__healthy": {
+    "disease_name": "Healthy",
+    "crop": "Wheat",
+    "severity": "None",
+    "symptoms": [],
+    "causes": "No disease detected",
+    "treatment": [
+      {
+        "type": "Maintenance",
+        "methods": [
+          "Irrigation: 400-600 mm total during season",
+          "Fertilizer: 120-150 kg N/hectare",
+          "Weed control at tillering stage",
+          "Monitor for pest (Hessian fly, armyworm)"
+        ]
+      }
+    ],
+    "prevention": [
+      "Continue crop protection measures",
+      "Regular scouting",
+      "Maintain soil health",
+      "Proper irrigation management"
+    ]
+  },
+  "wheat__septoria": {
+    "disease_name": "Septoria Leaf Blotch",
+    "crop": "Wheat",
+    "severity": "High",
+    "symptoms": [
+      "Small brown lesions with dark borders on leaves",
+      "Multiple small fruiting bodies (pycnidia) in lesions",
+      "Leaf yellowing and premature senescence",
+      "Can spread to glumes and cause premature grain ripening"
+    ],
+    "causes": "Fungal infection caused by Septoria tritici",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply azoxystrobin (0.4 L/hectare)",
+          "Use propiconazole (0.5 L/hectare)",
+          "Apply carbendazim (0.5 kg/hectare)",
+          "Spray at flag leaf emergence (GS39-41)"
+        ]
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties",
+      "Practice crop rotation (wheat-free 1-2 years)",
+      "Remove crop residue by burning or burial",
+      "Avoid overhead irrigation",
+      "Use disease-free seed from reputable source"
+    ]
+  },
+  "wheat__yellow_rust": {
+    "disease_name": "Yellow Rust (Stripe Rust)",
+    "crop": "Wheat",
+    "severity": "Very High",
+    "symptoms": [
+      "Yellow-orange pustules arranged in stripes on leaves",
+      "Typically appears on upper leaf surface",
+      "Can affect stems, glumes, and awns",
+      "Severe epidemics can destroy entire crops"
+    ],
+    "causes": "Fungal infection caused by Puccinia striiformis f. sp. tritici",
+    "optimal_conditions": "Cool temperatures (10-15°C) and high humidity",
+    "treatment": [
+      {
+        "type": "Chemical",
+        "methods": [
+          "Apply triazole fungicides (propiconazole 0.1%)",
+          "Use strobilurin fungicides (azoxystrobin)",
+          "Apply combination fungicides for resistance management",
+          "Spray immediately upon detection or at boot stage in high-risk areas"
+        ]
+      }
+    ],
+    "prevention": [
+      "Plant resistant varieties (very important)",
+      "Early sowing to avoid cool conditions during grain fill",
+      "Apply preventive fungicide at boot stage in susceptible areas",
+      "Use certified resistant seed",
+      "Monitor weather forecasts for favorable disease conditions"
+    ],
+    "frequency": "Spray every 10-14 days if conditions favor disease"
+  }
+}

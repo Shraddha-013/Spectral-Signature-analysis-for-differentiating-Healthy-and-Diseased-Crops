@@ -1,0 +1,214 @@
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+
+.dashboard-container{
+  min-height:100vh;
+  background:#f5f7fa;
+}
+
+/* Header */
+
+.dashboard-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:#2e7d32;
+  color:white;
+}
+
+.logout-btn{
+  background:white;
+  color:#2e7d32;
+  border:none;
+  padding:8px 16px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* Welcome */
+
+.welcome-section{
+  text-align:center;
+  padding:40px;
+}
+
+.welcome-section h2{
+  color:#2e7d32;
+}
+
+.welcome-section p{
+  color:#555;
+}
+
+/* Cards */
+
+.dashboard-cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:280px;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h3{
+  color:#2e7d32;
+}
+
+.card p{
+  color:#666;
+  margin-bottom:20px;
+}
+
+.card button{
+  padding:10px 20px;
+  border:none;
+  background:#2e7d32;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.card button:hover{
+  background:#1b5e20;
+}
+
+/* History */
+
+.history-section{
+  max-width:1000px;
+  margin:30px auto;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.history-section h3{
+  color:#2e7d32;
+  margin-bottom:10px;
+}
+
+.history-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:15px;
+}
+
+.history-item{
+  border:1px solid #dcdcdc;
+  padding:12px;
+  border-radius:8px;
+  background:#fafafa;
+}
+
+.history-item strong{
+  color:#2e7d32;
+}
+
+/* Footer */
+
+.dashboard-footer{
+  text-align:center;
+  margin-top:40px;
+  padding:15px;
+  background:#eee;
+}
+
+.history-actions {
+  margin-bottom: 12px;
+}
+
+.clear-history-btn,
+.view-history-btn,
+.secondary-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  margin-right: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view-history-btn,
+.secondary-btn {
+  background: #3498db;
+}
+
+.clear-history-btn:hover,
+.view-history-btn:hover,
+.secondary-btn:hover {
+  opacity: 0.85;
+}
+
+/* Floating Chatbot Icon */
+.chatbot-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #2e7d32, #4caf50);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.chatbot-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.chatbot-icon span {
+  font-size: 24px;
+  color: white;
+}
+
+/* Chatbot Modal */
+.chatbot-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001;
+}
+
+.chatbot-modal {
+  width: 90%;
+  max-width: 700px;
+  height: 80vh;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}

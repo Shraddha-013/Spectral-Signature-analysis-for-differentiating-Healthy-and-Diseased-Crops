@@ -1,0 +1,41 @@
+{
+  "num_classes": 27,
+  "class_indices": "C:\\Users\\Shraddha G Joshi\\OneDrive\\Documents\\spectral signature\\backend\\model\\class_indices.json",
+  "counts": {
+    "train": 23,
+    "validation": 3,
+    "test": 25
+  },
+  "reports": [
+    {
+      "model": "cnn",
+      "status": "build_only",
+      "parameters": 1247867,
+      "image_size": [
+        64,
+        64
+      ],
+      "num_classes": 27
+    },
+    {
+      "model": "ndvi",
+      "status": "build_only",
+      "parameters": 1248155,
+      "image_size": [
+        64,
+        64
+      ],
+      "num_classes": 27
+    },
+    {
+      "model": "unet",
+      "status": "build_only",
+      "parameters": 1966459,
+      "image_size": [
+        64,
+        64
+      ],
+      "num_classes": 27
+    }
+  ]
+}

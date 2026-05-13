@@ -1,0 +1,101 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+
+.register-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#2e7d32,#66bb6a);
+}
+
+/* Card */
+
+.register-card{
+  background:white;
+  padding:40px;
+  border-radius:12px;
+  width:380px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+/* Title */
+
+.register-title{
+  margin:0;
+  color:#2e7d32;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.register-subtitle{
+  margin-bottom:25px;
+  color:#555;
+}
+
+/* Input */
+
+.input-group{
+  text-align:left;
+  margin-bottom:18px;
+}
+
+.input-group label{
+  font-size:14px;
+  font-weight:bold;
+  display:block;
+  margin-bottom:5px;
+}
+
+.input-group input{
+  width:100%;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  font-size:14px;
+  box-sizing:border-box;
+}
+
+.register-note{
+  margin:0 0 18px;
+  color:#4e6b52;
+  font-size:13px;
+  line-height:1.5;
+  text-align:left;
+}
+
+/* Button */
+
+.register-btn{
+  width:100%;
+  padding:12px;
+  border:none;
+  background:#2e7d32;
+  color:white;
+  font-size:16px;
+  border-radius:6px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.register-btn:hover{
+  background:#1b5e20;
+}
+
+/* Login link */
+
+.login-text{
+  margin-top:20px;
+  font-size:14px;
+}
+
+.login-text span{
+  color:#2e7d32;
+  font-weight:bold;
+  cursor:pointer;
+}
